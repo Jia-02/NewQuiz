@@ -1,0 +1,18 @@
+<div style="display: flex;">
+  <span style="flex: 1 1 auto;"></span>
+  <div class="divCss1">
+  <h3>帳號:<input type="text" [(ngModel)] = "account"></h3>
+  <h3>密碼:<input type="text" [(ngModel)] = "password"></h3>
+  <div style="display: flex; margin: 10%;">
+    <button (click)="login()" style="margin-left: 20%; margin-top: 20%;">登入</button>
+    <span style="flex: 1 1 auto;"></span>
+    <button (click)="reg()" style="margin-right: 20%;margin-top: 20%;">註冊</button>
+  </div>
+  <div style="display: flex; padding-right: 10%;">
+    <span style="flex: 1 1 auto;"></span>
+    <button (click)="back()">回首頁</button>
+  </div>
+  </div>
+  <span style="flex: 1 1 auto;"></span>
+</div>
+
